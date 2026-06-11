@@ -17,11 +17,11 @@ Most of my work lives in private repos because it runs real businesses — happy
 
 ## How I work
 
-- **Agent-first:** Claude Code + Codex CLI every day — skills, subagents, MCP, git worktrees for parallel agents.
+- **Agent-first:** Claude Code + Codex CLI every day — skills, subagents, MCP, git worktrees, dynamic workflows, loops, etc.
 - **Deterministic core, probabilistic edges:** business logic lives in testable Python/TypeScript; agents handle orchestration and judgment.
-- **Evals before trust:** skills ship with eval suites and get iterated until they pass.
+- **Evals before trust:** Ship with eval suites and get iterated until they pass.
 
 ## Contact
 
 - LinkedIn: [jacobo-palacios-iglesias](https://www.linkedin.com/in/jacobo-palacios-iglesias/)
-- Email: jacopalas@gmail.com
+- 
