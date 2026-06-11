@@ -24,4 +24,3 @@ Most of my work lives in private repos because it runs real businesses — happy
 ## Contact
 
 - LinkedIn: [jacobo-palacios-iglesias](https://www.linkedin.com/in/jacobo-palacios-iglesias/)
-- 
